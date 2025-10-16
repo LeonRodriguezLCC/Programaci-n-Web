@@ -1,0 +1,259 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #181c24;
+  color: #e0e6ed;
+  line-height: 1.6;
+}
+
+header {
+  background: #23283b;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 1rem 0;
+}
+
+nav ul li {
+  margin: 0 1.5rem;
+}
+
+nav ul li a {
+  color: #e0e6ed;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+nav ul li a:hover {
+  color: #00bcd4;
+}
+
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  background: #23283b;
+  border-radius: 10px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.22);
+}
+
+h1, h2, h3 {
+  color: #00bcd4;
+  margin-bottom: 0.5rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-top: 1rem;
+}
+
+h2 {
+  font-size: 1.7rem;
+  margin-top: 2rem;
+}
+
+h3 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  color: #00bcd4;
+  border-left: 4px solid #4caf50;
+  padding-left: 10px;
+  transition: all 0.3s ease;
+}
+
+h3:hover {
+  color: #4caf50;
+  transform: translateX(5px);
+}
+
+#sobre-mi img {
+  display: block;
+  margin: 1rem auto;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 188, 212, 0.18);
+}
+
+#proyectos article {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #31374a;
+}
+
+#proyectos a {
+  color: #b39ddb;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0,2s;
+}
+
+#proyectos a:hover{
+    color:#ccb4fa;
+    text-decoration: underline;
+}
+#proyectos a:hover {
+  text-decoration: underline;
+}
+.descripcion {
+  display: none;
+}
+
+#contacto p{
+  text-align: center;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  max-width: 400px;
+  margin: 1rem auto;
+  border: 3px solid #2d374b;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+label {
+  font-weight: 500;
+  color: #00bcd4;
+}
+
+input, textarea {
+  padding: 0.5rem;
+  border: 1px solid #31374a;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: #181c24;
+  color: #e0e6ed;
+  transition: border 0.2s;
+}
+
+input:focus, textarea:focus {
+  border-color: #00bcd4;
+  outline: none;
+}
+
+button[type="submit"] {
+  background: #00bcd4;
+  color: #181c24;
+  border: none;
+  border-radius: 6px;
+  padding: 0.7rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+  background: #0097a7;
+}
+
+form a {
+  color: #43d854;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+form a:hover {
+  text-decoration: underline;
+  color: #43d854;
+}
+
+.wplink {
+  color: #43d854;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.wplink:hover{
+    color:#55e966;
+    text-decoration:underline;
+}
+
+.tglink{
+  color:#00bcd4;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.tglink:hover{
+    color:#00e1ff;
+    text-decoration: underline;
+}
+
+blockquote {
+  font-style: italic;
+  color: #b0bec5;
+  background: #23283b;
+  border-left: 4px solid #00bcd4;
+  padding: 0.7rem 1rem;
+  margin: 1rem 0;
+}
+
+aside {
+  background: #23283b;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 2rem 0;
+  color: #00bcd4;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem 0;
+  background: #23283b;
+  color: #e0e6ed;
+  margin-top: 2rem;
+  border-radius: 0 0 10px 10px;
+}
+
+#arriba {
+  display:none;
+  position: fixed;
+  bottom:30px;
+  right:30px;
+  font-size:18px;
+  background-color: #414d66;
+  color: rgb(163, 163, 163);
+  cursor:pointer;
+  padding:8px;
+  border-radius: 10px;
+  border:2px solid;
+  border-color:#00e1ff;
+  transition:background-color 0.3s, transform 0.3s, color 0.3s;
+}
+
+#arriba:hover{
+  background-color:#45577c;
+  transform:scale(1.1);
+  color:rgb(223, 223, 223);
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 0.5rem;
+  }
+  nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  #sobre-mi img {
+    width: 100%;
+    height: auto;
+  }
+  form {
+    max-width: 100%;
+  }
+}

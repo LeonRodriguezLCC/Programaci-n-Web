@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <link rel="stylesheet" href="../static/css/styles.css">
+  <meta charset="utf-8"> <!-- Acentos -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Responsive -->
+  <title>Portfolio - Leon Rodriguez</title>
+</head>
+<body>
+
+  <!-- navegación -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Inicio -->
+    <section id="inicio">
+      <h1>León Rodriguez</h1>
+      <p>Estudiante de Licenciatura en Ciencias de la Computación (FCEFN).</p>
+    </section>
+
+    <!-- Sobre mi -->
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>Soy León Rodríguez, Junior developer enfocado en aplicaciones de administración y progreso personal</p>
+      <img src="../static/images/RiceApp.jpeg" alt="Foto saludable y programadora" width="300" height="275">
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+      <article>
+        <h3 class="toggle-proyecto">CuisinApp</h3>
+        <p class="descripcion"> Un software de gestión gastronómica, conciste en un programa que facilita la administración de las transacciones del local, control de stock y ventas al publico.</p>
+        <h3 class="toggle-proyecto">MacroFit</h3>
+        <p class="descripcion"> Aplicación de control de macronutrientes y salud en general, que ligada a la base de datos de la Aplicación de gestion gastronimica, consigue informacion, recetas y precios que alimentan, literalmente😋, a esta app, y permite devolver al cliente un servicio más real.</p>
+        <h3 class="toggle-proyecto">FoodCore</h3>
+        <p class="descripcion"> Seria una idea cuya finalidad es la de fusionar en un futuro ambos proyectos y crear un ecosistema entre ambos donde los menues de los restaurantes le puedan sacar partido a la nececidad de la gente de "cumplir su dieta", mientras que la parte fitness se retroalimentaria constantemente de los usuarios y restaurantes.</p>        
+        <a href="https://github.com/LeonRodriguezLCC" target="_blank"> :Mi GitHub</a>
+
+    </article>
+    </section>
+
+    <!-- Contacto (Formulario) -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form id="formulario">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" type="text">
+        <label for="email">Email</label>
+        <input id="email" type="text">
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" ></textarea>
+        <button type="submit">Enviar</button>
+        <a href="wa.me/5492645846962" target="_blank" class="wplink"> :Mi Whatsapp</a>
+        <a href="https://t.me/LeonRodriguezLCC" target="_blank" class="tglink"> :Mi Telegram</a>
+      </form>
+        <p id="feedback">Complete el Formulario y se le responderá en Breves</p>
+
+    </section>
+
+    <!-- Referencias -->
+    <section id="referencias">
+      <h2>Referencias</h2>
+      <h4>CuisinApp</h4>
+      <blockquote>-Gracias a esta app, administrar nuestro restaurante nunca fue tan fácil. Centraliza ventas, stock y reservas en una sola plataforma, ahorrándonos tiempo y errores. Un servicio confiable y un equipo de soporte excelente. ¡Una inversión que realmente vale la pena! (Burguer Grill San Juan)
+      <br>-Ta bueno, no te voy a mentir (Luciano Rodriguez)
+        </blockquote>
+      <h4>MacroFit</h4>
+      <blockquote>-Esta app cambió mi manera de alimentarme y entrenar. El conteo de macros es súper preciso y las recomendaciones personalizadas me ayudaron a alcanzar mis objetivos más rápido. Fácil de usar, motivadora y 100% efectiva. ¡La recomiendo a todos los que quieren resultados reales! (Juana)
+      <br>-Ta bueno, no te voy a mentir (Nacho Bustos)
+        </blockquote>
+    </section>
+    <iframe width="420" height="315"  src="https://www.youtube.com/embed/qiQR5rTSshw">
+    </iframe>
+
+     <!-- Información adicional -->
+    <aside>
+      <h2>Información extra</h2>
+      <p><br>-Egresado en la EIDFS como técnico automotor<br>-Nivel de ingles: B2</p>
+    </aside>
+    
+    <button id="arriba">↑ Volver arriba ↑</button>
+
+  </main>
+  <script src="../static/js/script.js"></script>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 LFRS | <span id="fecha"></span></p>
+  </footer>
+</body>
+</html>
